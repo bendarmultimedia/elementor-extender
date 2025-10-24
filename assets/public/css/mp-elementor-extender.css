@@ -1,0 +1,9 @@
+.logo-mp-icon {
+    width: 24px;
+    height: 24px;
+    background: red;
+    display: block;
+    position: absolute;
+    bottom: 2px;
+    left: 2px;
+}

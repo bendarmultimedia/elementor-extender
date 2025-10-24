@@ -1,0 +1,222 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+"X-Generator: Poedit 3.6\n"
+"X-Poedit-Basepath: ../class\n"
+"X-Poedit-SearchPath-0: .\n"
+
+msgid "Main menu"
+msgstr "Menu główne"
+
+msgid "Offer"
+msgstr "Oferta"
+
+msgid "Hello"
+msgstr "Witaj"
+
+msgid "Checking"
+msgstr "Sprawdzanie"
+
+msgid "Text color"
+msgstr "Kolor tekstu"
+
+msgid "Primary color"
+msgstr "Kolor podstawowy"
+
+msgid "Link color"
+msgstr "Kolor linków"
+
+msgid "Link hover color"
+msgstr "Kolor linków po najechaniu"
+
+msgid "Cards with tags"
+msgstr "Karty z tagami"
+
+msgid "Published"
+msgstr "Opublikowano"
+
+msgid "Show tags"
+msgstr "Pokaż tagi"
+
+msgid "Show tag hash"
+msgstr "Pokaż hash tagów"
+
+msgid "Post tag section styles"
+msgstr "Style sekcji tagów postów"
+
+msgid "Tag Container Padding"
+msgstr "Dopełnienie  kontenera tagów"
+
+msgid "Tag Separator Thickness"
+msgstr "Grubość separatora tagów"
+
+msgid "Tag Separator Color"
+msgstr "Kolor separatora tagów"
+
+msgid "Border Radius"
+msgstr "Zaokrąglenie rogów"
+
+msgid "Tag Margin"
+msgstr "Margines tagów"
+
+msgid "Hash Color"
+msgstr "Kolor hasha"
+
+msgid "Simple List"
+msgstr "Prosta Lista"
+
+msgid "Pagination buttons"
+msgstr "Przyciski paginacji"
+
+msgid "Show Icon"
+msgstr "Pokaż ikonę"
+
+msgid "Tag Container Border Thickness"
+msgstr "Grubość obramowania kontenera tagów"
+
+msgid "Tag Container Border Color"
+msgstr "Kolor obramowania kontenera tagów"
+
+msgid "Text Color"
+msgstr "Kolor tekstu"
+
+msgid "Background Color"
+msgstr "Kolor tła"
+
+msgid "Post icon style"
+msgstr "Styl ikony postów"
+
+msgid "Icon"
+msgstr "Ikona"
+
+msgid "Icon Box Width"
+msgstr "Szerokość pola ikony"
+
+msgid "Icon Color"
+msgstr "Kolor ikony"
+
+msgid "Pagination Box Style"
+msgstr "Styl przycisków paginacji"
+
+msgid "Pagination Padding"
+msgstr "Dopełnienie paginacji"
+
+msgid "Border Size"
+msgstr "Grubość obramowania"
+
+msgid "Border Color"
+msgstr "Kolor obramowania"
+
+msgid "Normal"
+msgstr "Normalne"
+
+msgid "Hover"
+msgstr "Po najechaniu"
+
+msgid "Active"
+msgstr "Aktywny"
+
+msgid "Post Archive"
+msgstr "Archiwum Postów"
+
+msgid "Advanced Search"
+msgstr "Zaawansowana Wyszukiwarka"
+
+msgid "Select"
+msgstr "Rozwijane pole wyboru"
+
+msgid "Padding"
+msgstr "Wypełnienie"
+
+msgid "Option Text Color"
+msgstr "Kolor tekstu opcji"
+
+msgid "Option Background Color"
+msgstr "Kolor tła opcji"
+
+msgid "Search container padding"
+msgstr "Wypełnienie kontenera wyszukiwania"
+
+msgid "Select container padding"
+msgstr "Wypełnienie kontenera pola wyboru"
+
+msgid "Categories"
+msgstr "Kategorie"
+
+msgid "Searching in categories"
+msgstr "Wyszukiwanie w kategoriach"
+
+msgid "Select available categories"
+msgstr "Wybierz dostępne kategorie"
+
+msgid "Plugin settings"
+msgstr "Ustawienia wtyczki"
+
+msgid "Here you can customize options for our plugin."
+msgstr "Tutaj możesz dostosować opcje naszej wtyczki."
+
+msgid "Admin panel settings"
+msgstr "Ustawienia panelu administracyjnego"
+
+msgid "Search in title"
+msgstr "Wyszukiwanie w samym tytule"
+
+msgid "Custom queries"
+msgstr "Zapytania niestandardowe"
+
+msgid "Child pages"
+msgstr "Strony potomne"
+
+msgid "The ID of query for related child pages or posts."
+msgstr "Identyfikator zapytania dla powiązanych podrzędnych stron lub postów."
+
+msgid "You can type it in query ID in Elementor archive widgets."
+msgstr "Można go wpisać w identyfikatorze zapytania w widżetach archiwum Elementora."
+
+msgid "No page template defined for"
+msgstr "Nie zdefiniowano szablonu strony dla"
+
+msgid "No page template found."
+msgstr "Nie znaleziono szablonu dla strony."
+
+msgid "Check this option if you want search pages only by titles for better precision."
+msgstr "Zaznacz tę opcję jeśli chcesz wyszukiwać strony wyłącznie po tytułach dla lepszej precyzji."
+
+msgid "Card as link"
+msgstr "Karta jako link"
+
+msgid "Image carousel with links"
+msgstr "Karuzela obrazków z linkami"
+
+msgid "Child categories"
+msgstr "Kategorie potomne"
+
+msgid "subcategories"
+msgstr "podkategorie"
+
+msgid "The ID of query for related child categories of category."
+msgstr "Identyfikator zapytania dla powiązanych kategorii podrzędnych kategorii."
+
+msgid "Leave empty to use current archive category."
+msgstr "Pozostaw puste, aby użyć bieżącej kategorii archiwum."
+
+msgid "Hover / Current"
+msgstr "Po najechaniu / Aktywny"
+
+msgid "Parent Categories"
+msgstr "Kategorie nadrzędne"
+
+msgid "Gap Between Buttons"
+msgstr "Odstęp między przyciskami"
+
+msgid "Subcategories"
+msgstr "Podkategorie"
